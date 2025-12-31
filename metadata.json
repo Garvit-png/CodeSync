@@ -1,0 +1,5 @@
+{
+  "name": "CodeSync",
+  "description": "An offline-capable local code editor with real-time cross-tab collaboration, instant preview, and chat.",
+  "requestFramePermissions": []
+}
